@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "url": "bundles/solar-1.0.0.zip",
+  "notes": "Atualização automática dentro do jogo.",
+  "minNative": 10,
+  "apk": "https://raw.githubusercontent.com/michaellgomes/solar-atualizacoes/main/apk/solar-aventura-do-sol.apk",
+  "date": "2026-12-08T17:04:52.079Z"
+}
