@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "url": "bundles/solar-1.0.3.zip",
-  "notes": "Tela cheia no iPhone e ajustes de tela.",
+  "version": "1.0.4",
+  "url": "bundles/solar-1.0.4.zip",
+  "notes": "Uma placa especial na largada.",
   "minNative": 10,
   "apk": "https://raw.githubusercontent.com/michaellgomes/solar-atualizacoes/main/apk/solar-aventura-do-sol.apk",
-  "date": "2026-12-17T19:29:08.906Z"
+  "date": "2026-12-17T23:16:40.365Z"
 }
