@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "url": "bundles/solar-1.0.1.zip",
-  "notes": "Atualização de teste: agora o jogo se atualiza sozinho!",
+  "version": "1.0.3",
+  "url": "bundles/solar-1.0.3.zip",
+  "notes": "Tela cheia no iPhone e ajustes de tela.",
   "minNative": 10,
   "apk": "https://raw.githubusercontent.com/michaellgomes/solar-atualizacoes/main/apk/solar-aventura-do-sol.apk",
-  "date": "2026-12-08T17:28:08.974Z"
+  "date": "2026-12-17T19:29:08.906Z"
 }
