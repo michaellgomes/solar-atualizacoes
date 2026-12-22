@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "url": "bundles/solar-1.0.4.zip",
-  "notes": "Uma placa especial na largada.",
+  "version": "1.2.1",
+  "url": "bundles/solar-1.2.1.zip",
+  "notes": "Agora dá para escolher 2D ou 3D! No 3D a Solar corre em três faixas e também voa com as asas.",
   "minNative": 10,
   "apk": "https://raw.githubusercontent.com/michaellgomes/solar-atualizacoes/main/apk/solar-aventura-do-sol.apk",
-  "date": "2026-12-17T23:16:40.365Z"
+  "date": "2026-12-22T19:10:06.546Z"
 }
